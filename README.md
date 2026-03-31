@@ -4,53 +4,89 @@
 </p>
 
 <!-- Intro -->
-<h2 align="center">👨‍💻 Frontend Developer | 🎓 Fresh Software Engineering Graduate | 🔍 UI/UX Enthusiast</h2>
+<h2 align="center">🛍️ Shopify Developer | ⚡ Next.js Developer | 💻 Full Stack Developer</h2>
 <p align="center">
-  Passionate about crafting responsive web interfaces with React.js and bringing designs to life through clean, accessible code and modern UI animations.
+  I build scalable, high-performance web applications using a full-stack approach, specializing in Shopify development, Next.js, and modern web technologies.
 </p>
 
 ---
 
 ### 🧠 About Me
 
-- 🎓 Fresh graduate in Software Engineering (University of Mianwali)  
-- ⚛️ Focused on **Frontend Development** using **React.js**, **Tailwind CSS**, and **JavaScript**  
-- ✨ Experience with modern animation tools like **GSAP** and **Framer Motion**  
-- 🧠 Basic understanding of **Computer Vision** using **YOLOv8**, **Python**, and **OpenCV**  
-- 🌱 Currently enhancing skills in **UI/UX**, **API Integration**, and performance optimization  
+- 🎓 Software Engineering graduate from **University of Mianwali**
+- 🛍️ Experienced in **Shopify theme development & customization** (Liquid, sections, templates, layouts)
+- ⚡ Strong in **Next.js** for building fast, SEO-friendly, and scalable applications
+- ⚛️ Skilled in **React.js**, **JavaScript**, **Tailwind CSS**, and **Material UI**
+- 🌐 Develop **full-stack applications** using **MERN Stack (MongoDB, Express.js, React.js, Node.js)**
+- 🔗 Experienced in building and integrating **RESTful APIs**
+- 🚀 Focused on performance, scalability, and clean architecture
+- 🧠 Experience with **AI & Computer Vision** using **YOLOv8**, **Python**, and **OpenCV**
+- 🌱 Continuously improving in **Shopify advanced customization**, **Next.js architecture**, and backend systems
 
 ---
 
 ### 🛠️ Tech Stack
 
 #### 💻 Languages
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=for-the-badge&logo=css3)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=for-the-badge&logo=javascript)
 ![Python](https://img.shields.io/badge/-Python-black?style=for-the-badge&logo=python)
-![C++](https://img.shields.io/badge/-C++-black?style=for-the-badge&logo=cplusplus)
+![HTML5](https://img.shields.io/badge/-HTML5-black?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-black?style=for-the-badge&logo=css3)
 
-#### 🧰 Frameworks & Libraries
+#### 🛒 Shopify & Frontend
+![Shopify](https://img.shields.io/badge/-Shopify-black?style=for-the-badge&logo=shopify)
+![Liquid](https://img.shields.io/badge/-Liquid-black?style=for-the-badge&logo=shopify)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logo=next.js)
 ![React](https://img.shields.io/badge/-React-black?style=for-the-badge&logo=react)
-![React Native](https://img.shields.io/badge/-React%20Native-black?style=for-the-badge&logo=react)
 ![Tailwind CSS](https://img.shields.io/badge/-TailwindCSS-black?style=for-the-badge&logo=tailwind-css)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-black?style=for-the-badge&logo=bootstrap)
+![Material UI](https://img.shields.io/badge/-Material%20UI-black?style=for-the-badge&logo=mui)
+
+#### ⚙️ Backend & Database
+![Node.js](https://img.shields.io/badge/-Node.js-black?style=for-the-badge&logo=node.js)
+![Express.js](https://img.shields.io/badge/-Express.js-black?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=for-the-badge&logo=mongodb)
+![SQL](https://img.shields.io/badge/-SQL-black?style=for-the-badge&logo=mysql)
+
+#### 🎨 Animation & Tools
 ![GSAP](https://img.shields.io/badge/-GSAP-black?style=for-the-badge&logo=greensock)
 ![Framer Motion](https://img.shields.io/badge/-Framer%20Motion-black?style=for-the-badge&logo=framer)
-![OpenCV](https://img.shields.io/badge/-OpenCV-black?style=for-the-badge&logo=opencv)
-
-#### 🔧 Tools & Platforms
 ![Git](https://img.shields.io/badge/-Git-black?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-black?style=for-the-badge&logo=visual-studio-code)
 ![Figma](https://img.shields.io/badge/-Figma-black?style=for-the-badge&logo=figma)
+
+#### 🤖 AI / Computer Vision
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-black?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/-OpenCV-black?style=for-the-badge&logo=opencv)
+
+---
+
+### 💼 What I Do
+
+- 🛍️ Develop and customize **Shopify themes**
+- ⚡ Build high-performance apps using **Next.js**
+- 🌐 Develop **full-stack applications** (Frontend + Backend + Database)
+- 🔗 Create and integrate **RESTful APIs**
+- 📱 Build responsive, accessible, and optimized UI/UX
+- 🚀 Deliver end-to-end solutions from idea → deployment
+
+---
+
+### 📂 Featured Projects
+
+- **SensiView** – AI-powered mobile app (React Native + Django + YOLOv8)
+- **Chat App** – Real-time messaging (MERN + Socket.io)
+- **Portfolio Website** – Modern UI (React + Tailwind + GSAP + Framer Motion)
+- **Movie Explorer** – Full-stack platform (MERN + TMDb API)
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="170px" src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=react&include_all_commits=true" />
-  <img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&langs_count=8&theme=react" />
+  <img height="170px" src="https://github-readme-stats.vercel.app/api?username=imran-dev0&show_icons=true&theme=react&include_all_commits=true" />
+  <img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imran-dev0&layout=compact&langs_count=8&theme=react" />
 </p>
 
 ---
