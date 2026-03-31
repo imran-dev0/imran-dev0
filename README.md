@@ -4,7 +4,7 @@
 </p>
 
 <!-- Intro -->
-<h2 align="center">🛍️ Shopify Developer | ⚡ Next.js Developer | 💻 Full Stack Developer</h2>
+<h2 align="center">🛍️ Shopify Developer | ⚡ Next.js/MERN Developer | 💻 Full Stack Developer</h2>
 <p align="center">
   I build scalable, high-performance web applications using a full-stack approach, specializing in Shopify development, Next.js, and modern web technologies.
 </p>
@@ -97,7 +97,7 @@
   <a href="mailto:mimrankhan0051@gmail.com" target="_blank">
     <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/imran-khan-173584275/" target="_blank">
+  <a href="[https://www.linkedin.com/in/imran-khan-173584275/](https://www.linkedin.com/in/muhammad-imran-ullah-khan-173584275/)" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/imran-dev0" target="_blank">
