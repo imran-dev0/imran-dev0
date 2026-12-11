@@ -82,22 +82,13 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="170px" src="https://github-readme-stats.vercel.app/api?username=imran-dev0&show_icons=true&theme=react&include_all_commits=true" />
-  <img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imran-dev0&layout=compact&langs_count=8&theme=react" />
-</p>
-
----
-
 ### 📫 Contact Me
 
 <p align="center">
   <a href="mailto:mimrankhan0051@gmail.com" target="_blank">
     <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="[https://www.linkedin.com/in/imran-khan-173584275/](https://www.linkedin.com/in/muhammad-imran-ullah-khan-173584275/)" target="_blank">
+  <a href="[https://www.linkedin.com/in/imran-khan-173584275/](https://www.linkedin.com/in/mimrankhan908/)" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/imran-dev0" target="_blank">
